@@ -31,3 +31,11 @@ npm run build
 ```
 
 That produces the static site in `dist/` and then builds the Pagefind search index.
+
+## Checks
+
+```bash
+npm ci           # must succeed: package.json and package-lock.json are kept in sync
+npm run check    # Astro and TypeScript diagnostics
+npm run build
+```
